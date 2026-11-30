@@ -13,7 +13,6 @@ env/
 !predicciones_prueba.csv
 
 # Modelo entrenado (pesa y se regenera con train.py)
-*.joblib
 *.pkl
 
 # Ejecución y pruebas
