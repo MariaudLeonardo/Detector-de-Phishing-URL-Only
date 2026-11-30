@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Datos grandes (el dataset se descarga aparte, no se sube)
+*.csv
+!verificacion.csv
+!latencias_windows.csv
+!latencias_desarrollo.csv
+!predicciones_prueba.csv
+
+# Modelo entrenado (pesa y se regenera con train.py)
+*.joblib
+*.pkl
+
+# Ejecución y pruebas
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Documentos generados (el reporte final se entrega aparte)
+*.pdf
+*.docx
+*.pptx
+*.zip
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp

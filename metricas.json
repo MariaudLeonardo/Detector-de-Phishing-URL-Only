@@ -1,0 +1,42 @@
+{
+  "registros": {
+    "entrenamiento": 48000,
+    "prueba": 12000
+  },
+  "C": 1.0,
+  "f1_validacion_cruzada": 0.7472704669240775,
+  "umbral": 0.5,
+  "f1": 0.7439232218136156,
+  "precision": 0.8053991066226451,
+  "recall": 0.6911666666666667,
+  "exactitud": 0.7620833333333333,
+  "auc": 0.8462760833333333,
+  "fpr": 0.167,
+  "fnr": 0.30883333333333335,
+  "matriz_confusion": {
+    "tp": 4147,
+    "tn": 4998,
+    "fp": 1002,
+    "fn": 1853
+  },
+  "f1_ic95_limite_inferior": 0.7363657340258404,
+  "h1_respaldada": false,
+  "coeficientes": {
+    "url_length": 0.1215,
+    "number_of_dots_in_url": 1.2126,
+    "number_of_digits_in_url": 1.3696,
+    "number_of_special_char_in_url": -0.539,
+    "number_of_hyphens_in_url": -0.2088,
+    "number_of_slash_in_url": 1.3412,
+    "number_of_questionmark_in_url": 1.4281,
+    "number_of_equal_in_url": 0.8242,
+    "domain_length": 1.7972,
+    "having_digits_in_domain": 0.1609,
+    "number_of_subdomains": -1.7323,
+    "path_length": -0.4966,
+    "having_query": -0.9892,
+    "entropy_of_url": -0.4424,
+    "entropy_of_domain": 0.3063
+  },
+  "intercepto": 0.5723912858763567
+}
